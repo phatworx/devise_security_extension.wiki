@@ -1,7 +1,10 @@
 ## Installation
 Install 'devise_security_extension' by typing in the console:
+
 `gem install devise_security_extension`
+
 Add in Gemfile line:
+
 `gem 'devise_security_extension'`
 
 ## Configuration
