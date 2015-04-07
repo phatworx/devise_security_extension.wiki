@@ -75,5 +75,23 @@ before the code will regenerate ( [discussion](https://github.com/phatworx/devis
 But if you want to show this to user you can do it by adding something like this to your view:
 
 ```erb
-  <p>After <strong><%= resource.paranoid_attempts_remaining %></strong> faild attemtps, code will be regenerated<p>
+  <p>After <strong><%= Devise.paranoid_code_regenerate_after_attempt %></strong> failed attempts, code will be regenerated<p>
+  <p><strong><%= resource.paranoid_attempts_remaining %></strong> attempts remaining</p>
+```
+
+### change number of attempts
+
+```
+# config/initializers/devise.rb
+Devise.setup do |config|
+  # ...
+    config.paranoid_code_regenerate_after_attempt = 99
+  # ...
+end
+```
+
+..or
+
+```
+Devise.paranoid_code_regenerate_after_attempt = 99
 ```
