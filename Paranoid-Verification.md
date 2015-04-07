@@ -1,4 +1,3 @@
-# Paranoid Verification
 
 Generate verification code that user need to insert before using application.
 User won't be able to access other parts of application until he fills in this verification code.
